@@ -1,39 +1,25 @@
-# Medieval_SMP Roadmap
+# TODO
 
-## Completed
-- Next.js setup
-- Multi-page routing
-- Medieval theme
-- Join page
-- Rules page
-- Kingdoms page
-- Contact page
-- Suggestions API
-- Nexi Labs branding
+## High Priority
 
-## In Progress
-- Discord suggestion webhook
-- Better homepage
-- Gallery system
-- News system
-- Events system
+- Finish Discord OAuth
+- Complete Supabase backend
+- Media Library SQL
+- Ticket SQL
+- Notification SQL
+- Backup SQL
 
-## Planned V7
-- Responsive mobile navbar
-- Realm dashboard cards
-- Suggestion categories
-- News data system
-- Event countdowns
-- Gallery lightbox
-- Kingdom profiles
-- SEO metadata
-- PWA support
+## Medium Priority
 
-## Planned V8
-- Discord OAuth login
-- Player profiles
-- Staff dashboard
-- Admin panel
-- Screenshot uploads
-- Suggestion management
-- Analytics
+- Rich Markdown editor
+- Interactive Realm Map
+- Discord Bot integration
+- Analytics graphs
+- User profiles
+
+## Low Priority
+
+- PWA
+- Multi-language support
+- Theme customisation
+- Mobile app
