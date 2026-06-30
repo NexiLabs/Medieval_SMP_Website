@@ -1,0 +1,10 @@
+{
+  "name": "Medieval_SMP",
+  "short_name": "Medieval_SMP",
+  "description": "Minecraft Bedrock PvE Realm website by Nexi Labs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080704",
+  "theme_color": "#c89b3c",
+  "icons": []
+}
