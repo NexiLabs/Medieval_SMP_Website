@@ -35,3 +35,21 @@ https://discord.gg/wpYEz5QAV
 Proprietary software owned by Nexi Labs.
 
 © 2026 Nexi Labs. All Rights Reserved.
+
+
+## Screenshots
+
+Screenshots/GIFs will be added before public deployment.
+
+Suggested screenshots:
+
+- Homepage
+- Admin dashboard
+- News CMS
+- Gallery manager
+- Realm dashboard
+- Mobile navigation
+
+## Development Status
+
+This project is currently in active development before Vercel deployment.
