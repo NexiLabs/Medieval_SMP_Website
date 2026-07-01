@@ -25,7 +25,8 @@ const groups = [
     title: "⚙ Admin",
     links: [
       ["Analytics", "/admin/analytics"],
-      ["Notifications", "/notifications"],
+      ["Notifications", "/admin/notifications"],
+      ["Backups", "/admin/backups"],
       ["Settings", "/admin/settings"],
       ["Audit Logs", "/admin/audit"],
     ],
